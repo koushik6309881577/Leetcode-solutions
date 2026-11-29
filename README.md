@@ -94,6 +94,7 @@ My java DSA practice and Leetcode solutions
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0547-number-of-provinces](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Union-Find
@@ -170,12 +171,14 @@ My java DSA practice and Leetcode solutions
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
