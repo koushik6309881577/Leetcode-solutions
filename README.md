@@ -90,6 +90,7 @@ My java DSA practice and Leetcode solutions
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0547-number-of-provinces](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -99,6 +100,7 @@ My java DSA practice and Leetcode solutions
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0547-number-of-provinces](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,6 +178,7 @@ My java DSA practice and Leetcode solutions
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -184,6 +187,7 @@ My java DSA practice and Leetcode solutions
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
