@@ -22,6 +22,7 @@ My java DSA practice and Leetcode solutions
 | [0875-koko-eating-bananas](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
@@ -41,6 +42,7 @@ My java DSA practice and Leetcode solutions
 | [0804-unique-morse-code-words](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0804-unique-morse-code-words/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -165,6 +167,7 @@ My java DSA practice and Leetcode solutions
 | ------- | ------- |
 | [0050-powx-n](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0050-powx-n/) | Medium |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
+| [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [3270-find-the-key-of-the-numbers](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/3270-find-the-key-of-the-numbers/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
@@ -248,8 +251,10 @@ My java DSA practice and Leetcode solutions
 | [0424-longest-repeating-character-replacement](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 <!---LeetCode Topics End-->
