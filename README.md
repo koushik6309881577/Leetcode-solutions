@@ -27,6 +27,7 @@ My java DSA practice and Leetcode solutions
 | [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -95,6 +96,7 @@ My java DSA practice and Leetcode solutions
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -156,6 +158,7 @@ My java DSA practice and Leetcode solutions
 | [0338-counting-bits](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0338-counting-bits/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 ## Binary Indexed Tree
@@ -173,6 +176,7 @@ My java DSA practice and Leetcode solutions
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [3270-find-the-key-of-the-numbers](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/3270-find-the-key-of-the-numbers/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 ## Recursion
@@ -266,4 +270,9 @@ My java DSA practice and Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0090-subsets-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 <!---LeetCode Topics End-->
