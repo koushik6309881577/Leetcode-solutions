@@ -7,6 +7,7 @@ My java DSA practice and Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0055-jump-game](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0055-jump-game/) | Medium |
+| [0090-subsets-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -151,6 +152,7 @@ My java DSA practice and Leetcode solutions
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0090-subsets-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0338-counting-bits](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0338-counting-bits/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
@@ -260,4 +262,8 @@ My java DSA practice and Leetcode solutions
 | [0560-subarray-sum-equals-k](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0090-subsets-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 <!---LeetCode Topics End-->
