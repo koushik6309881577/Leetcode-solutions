@@ -10,12 +10,14 @@ class Solution {
      void func(int i,int arr[],int target,List<Integer>list)
     {
         
-        if( i==arr.length  )
-        {
-            if(target==0)
-            l.add(new ArrayList<>(list));
-            return;
-        }
+       if (target == 0) {
+    l.add(new ArrayList<>(list));
+    return;
+}
+
+if (i == arr.length) {
+    return;
+}
 
         if(arr[i]<=target)
         {
