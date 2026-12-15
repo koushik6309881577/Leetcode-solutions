@@ -114,6 +114,7 @@ My java DSA practice and Leetcode solutions
 | [0547-number-of-provinces](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [1971-find-if-path-exists-in-graph](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -124,15 +125,18 @@ My java DSA practice and Leetcode solutions
 | [0547-number-of-provinces](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [1971-find-if-path-exists-in-graph](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0547-number-of-provinces](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0547-number-of-provinces/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0547-number-of-provinces/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
