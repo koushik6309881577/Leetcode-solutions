@@ -20,7 +20,7 @@ class Solution {
 
         if(root==null)
         return list;
-        q.addLast(root);
+        q.addFirst(root);
         boolean bool=false;
         while(!q.isEmpty())
         {
