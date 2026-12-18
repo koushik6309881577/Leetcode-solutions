@@ -144,6 +144,7 @@ My java DSA practice and Leetcode solutions
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0185-department-top-three-salaries](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0185-department-top-three-salaries/) | Hard |
 | [1757-recyclable-and-low-fat-products](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
