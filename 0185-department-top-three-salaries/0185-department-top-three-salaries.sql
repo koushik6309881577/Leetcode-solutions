@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+select d.name as department,e.name as Employee,e.salary as Salary from (select e.salary,e.name,e.departmentId, dense_rank() over(partition by e.departmentId order by e.salary desc ) as rnk from employee e) as e inner join department d on e.departmentId=d.id where e.rnk<=3;
