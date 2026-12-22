@@ -148,6 +148,7 @@ My java DSA practice and Leetcode solutions
 | [0185-department-top-three-salaries](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0196-delete-duplicate-emails](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [1075-project-employees-i](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1075-project-employees-i/) | Easy |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1587-bank-account-summary-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1587-bank-account-summary-ii/) | Easy |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1633-percentage-of-users-attended-a-contest/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1667-fix-names-in-a-table/) | Easy |
