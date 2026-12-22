@@ -150,6 +150,7 @@ My java DSA practice and Leetcode solutions
 | [1075-project-employees-i](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1075-project-employees-i/) | Easy |
 | [1587-bank-account-summary-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1587-bank-account-summary-ii/) | Easy |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1633-percentage-of-users-attended-a-contest/) | Easy |
+| [1667-fix-names-in-a-table](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1693-daily-leads-and-partners](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1693-daily-leads-and-partners/) | Easy |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1741-find-total-time-spent-by-each-employee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
