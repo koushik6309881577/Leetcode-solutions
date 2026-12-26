@@ -7,6 +7,7 @@ My java DSA practice and Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0055-jump-game](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0055-jump-game/) | Medium |
 | [0090-subsets-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
@@ -309,6 +310,7 @@ My java DSA practice and Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0090-subsets-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Combinatorics
