@@ -35,6 +35,7 @@ My java DSA practice and Leetcode solutions
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,6 +54,7 @@ My java DSA practice and Leetcode solutions
 | [0930-binary-subarrays-with-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -77,6 +79,7 @@ My java DSA practice and Leetcode solutions
 | [0455-assign-cookies](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0561-array-partition](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0561-array-partition/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -278,6 +281,7 @@ My java DSA practice and Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
