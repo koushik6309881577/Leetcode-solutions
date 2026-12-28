@@ -170,6 +170,7 @@ My java DSA practice and Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0055-jump-game](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0055-jump-game/) | Medium |
+| [0070-climbing-stairs](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0338-counting-bits](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0338-counting-bits/) | Easy |
@@ -205,6 +206,7 @@ My java DSA practice and Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0050-powx-n/) | Medium |
+| [0070-climbing-stairs](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
@@ -348,4 +350,8 @@ My java DSA practice and Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0785-is-graph-bipartite](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
