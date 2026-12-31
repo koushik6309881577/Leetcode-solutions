@@ -6,6 +6,7 @@ My java DSA practice and Leetcode solutions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0039-combination-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0055-jump-game](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0055-jump-game/) | Medium |
@@ -40,6 +41,7 @@ My java DSA practice and Leetcode solutions
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0076-minimum-window-substring](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
