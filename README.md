@@ -9,6 +9,7 @@ My java DSA practice and Leetcode solutions
 | [0001-two-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0039-combination-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0040-combination-sum-ii/) | Medium |
+| [0041-first-missing-positive](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0041-first-missing-positive/) | Hard |
 | [0055-jump-game](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0055-jump-game/) | Medium |
 | [0090-subsets-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
@@ -42,6 +43,7 @@ My java DSA practice and Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
+| [0041-first-missing-positive](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0041-first-missing-positive/) | Hard |
 | [0076-minimum-window-substring](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/koushik6309881577/Leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
