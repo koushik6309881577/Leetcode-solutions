@@ -15,44 +15,43 @@
  */
 class Solution {
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
-        List<List<Integer>>list=new ArrayList<>();
-        Deque <TreeNode> q = new ArrayDeque();
-
-        if(root==null)
-        return list;
-        q.addFirst(root);
-        boolean bool=false;
+        Deque<TreeNode>q=new ArrayDeque<>();
+        if(root!=null)
+        q.addLast(root);
+         List<List<Integer>>list=new ArrayList<>();
+         boolean ans=true;
         while(!q.isEmpty())
         {
-            List<Integer>l=new ArrayList<>();
             int n=q.size();
+            List<Integer>l=new ArrayList<>();
+            
             for(int i=0;i<n;i++)
             {
-            
-            if(!bool)
-            {
-                TreeNode cur=q.pollFirst();
-                l.add(cur.val);
-                if(cur.left!=null)
-                q.addLast(cur.left);
-                if(cur.right!=null)
-                q.addLast(cur.right);
+                if(ans)
+                {
+                    TreeNode cur=q.pollLast();
+                    l.add(cur.val);
+                    if(cur.left!=null)
+                    q.addFirst(cur.left);
+                    if(cur.right!=null)
+                    q.addFirst(cur.right);
+                }
+                else
+                {
+                    TreeNode cur=q.pollFirst();
+                    l.add(cur.val);
+                    if(cur.right!=null)
+                    q.addLast(cur.right);
+                    if(cur.left!=null)
+                    q.addLast(cur.left);
+                    
+                }
             }
-            else
-            {
-                TreeNode cur=q.pollLast();
-                l.add(cur.val);
-                if(cur.right!=null)
-                q.addFirst(cur.right);
-                if(cur.left!=null)
-                q.addFirst(cur.left);
+ans=!ans;
+list.add(l);
 
-            }
-            
-            }
-            bool=!bool;
-            list.add(l);
 
+            
         }
         return list;
         
